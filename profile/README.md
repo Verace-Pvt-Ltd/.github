@@ -38,6 +38,6 @@ Our seventh track, **Agents**, asks how software can learn from tool outcomes wh
 
 What would convince you that a robot learned a useful correction? [Start a discussion](https://github.com/Verace-Pvt-Ltd/research-notes/discussions) with the task, the one condition you would change and the result you would expect.
 
-[About Verace](https://verace.in/about/) · [LinkedIn](https://www.linkedin.com/company/verace-ai/) · [X](https://x.com/Verace_ai) · [Instagram](https://www.instagram.com/verace_ai/) · [Threads](https://www.threads.com/@verace_ai) · [Contact](mailto:krrish@verace.in)
+[About Verace](https://verace.in/about/) · [LinkedIn](https://www.linkedin.com/company/verace-ai/) · [X](https://x.com/Verace_ai) · [Instagram](https://www.instagram.com/verace_ai/) · [Threads](https://www.threads.com/@verace_ai) · [YouTube](https://www.youtube.com/@Verace_ai) · [Medium](https://medium.com/@Verace_ai) · [Contact](mailto:krrish@verace.in)
 
 © 2026 Verace Pvt Ltd. All rights reserved. See each repository for its license terms.
